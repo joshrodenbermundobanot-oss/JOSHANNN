@@ -1,0 +1,39 @@
+body {
+    background-color: antiquewhite;
+}
+
+h6 {
+    color: blue;
+    font-size: 20px;
+    padding: 5px;
+}
+
+p {
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+    border: 1px solid black;
+    margin: 12px;
+}
+
+a:link {
+  color: green;
+  background-color: transparent;
+}
+
+a:visited {
+  color: pink;
+  background-color: transparent;
+}
+
+a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
