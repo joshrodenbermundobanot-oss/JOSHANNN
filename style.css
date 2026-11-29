@@ -37,3 +37,105 @@ a:active {
   background-color: transparent;
   text-decoration: underline;
 }
+<!--------------------------------------->
+.first {width: 100%;}
+
+.first th, .first td {
+    border: 1px dashed black;
+    border-radius: 10px;
+    text-align: center;
+    padding: 8px;
+}
+
+.first td {
+    background-color: rgba(193, 104, 84, 0.814);
+}
+
+.second {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.second th, .second td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.second tr:nth-child(even) {
+    background-color: rgba(193, 104, 84, 0.814);
+}
+
+.second td:nth-child(even) {
+    background-color: rgba(162, 91, 75, 0.814);
+}
+
+.third {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.third th, .third td {
+    padding: 8px;
+    text-align: left;
+    background-color: transparent;
+}
+
+.third tr {
+    border-bottom: 1px solid #ddd;
+}
+
+.third th {
+    border-bottom: 2px solid #ddd;
+}
+
+.third th.hover, .third td:hover {
+    background-color: rgba(193, 104, 84, 0.814);
+}
+
+.ul1 {
+  color: white;
+  list-style-type: none;
+  margin: 5;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+.ol1 {
+  background-color: #772929;
+  color: white;
+}
+
+.innerol1 {
+  width: 70px;
+  border-collapse: collapse;
+  background-color: #9d3e3e;
+  color: white;
+  list-style-type: square;
+}
+
+.navigationbar {
+  list-style-type: none;
+  width: 300px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+.navigationbar li {
+  float: left;
+}
+
+.navigationbar li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  text-decoration: none;
+}
+
+.navigationbar li a:hover {
+  background-color: #111111;
+}

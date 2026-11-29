@@ -3,7 +3,8 @@
 <html lang="en">
 <head>
     <link rel="stylesheet" href="./style.css">
-    <title>GOOGLE</title>
+    <title>MY WEBSITE</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.jpg">
 </head>
         
 <body>
@@ -141,6 +142,216 @@ The image will float to the right of the text.</p>
 
 <p><img src="images/catkembot.gif" style="float:left;width:42px;height:42px;">
 The image will float to the left of the text.</p>
+
+
+<img src="	https://www.w3schools.com/html/workplace.jpg" alt="Workplace" usemap="#workmap" width="400" height="379">
+
+<map name="workmap">
+  <area shape="rect" coords="34,44,270,350" alt="Computer" target="_blank"
+        href="https://www.google.com/search?q=computer"
+        onclick="myFunctionCof()">
+  <area shape="rect" coords="290,172,333,250" alt="Phone" target="_blank"
+        href="https://www.google.com/search?q=phone"
+        onclick="myFunctionPhone()">
+  <area shape="circle" coords="337,300,44" alt="Cup of coffee" target="_blank" 
+        href="https://www.google.com/search?q=coffee"
+        onclick="myFunction()">
+</map>
+
+<script>
+    function myFunction() { alert("Youu clicked the coffee cup!");}
+    function myFunctionCof() {alert("Youu clicked the computer!");}
+    function myFunctionPhone() {alert("Youu clicked the phone!");}
+</script>
+
+<br><br>
+<p class="custom-style"> This is a paragraph with a custom style.</p>
+
+<style>
+    .custom-style {
+        color: rgb(255, 250, 250);
+
+        font-family: Arial, sans-serif;
+        background-image: url('images/lilybg.jpg');
+        background-size: cover;
+        width: 300px; height: 15px;
+        background-position: center;
+        padding: 10px;
+        border: 1px solid rgb(95, 47, 95);
+    }
+</style>
+
+<picture>
+    <source media="(min-width: 800px)" srcset="images/whole.jpg">
+    <source media="(min-width: 300px)" srcset="images/half.jpg">
+    <img src="images/joshblack.jpg" alt="Josh Black" width="200">
+</picture>
+
+<style>
+   table:first-of-type th,
+    table:first-of-type td {
+    border: 1px dashed black;
+    border-radius: 10px;
+    text-align: center;
+    padding: 8px;
+}
+
+   td {
+    background-color: rgba(193, 104, 84, 0.814);
+    border-radius: 10px;
+   }
+</style>
+
+<!-- First table -->
+<table class="first" style="width:100%">
+    <tr>
+        <th style="width:60%">Name</th>
+        <th>Age</th>
+        <th>City</th>
+    </tr>
+
+    <tr style="height:70px;">
+       <td>John Doe</td>
+       <td>30</td>
+       <td>New York</td>
+    </tr>
+
+    <tr>
+        <td>Jane Smith</td>
+        <td>25</td>
+        <td>Los Angeles</td>
+    </tr>
+
+    <tr>
+        <td>Mike Johnson</td>
+        <td>35</td>
+        <td>Chicago</td>
+    </tr>
+</table>
+<br><br>
+
+<!-- SECOND TABLE -->
+<table class="second">
+    <caption>Name and Age</caption>
+
+    <tr>
+        <th colspan="2">Name</th>
+        <th>Age</th>
+        <th>BirthDate</th>
+    </tr>
+
+    <tr>
+        <td>Jill</td>
+        <td>Smith</td>
+        <td>50</td>
+        <td>1973-05-15</td>
+    </tr>
+
+    <tr>
+        <td>Eve</td>
+        <td>Jackson</td>
+        <td>94</td>
+        <td>1928-11-30</td>
+    </tr>
+
+    <tr>
+        <td>John</td>
+        <td>Doe</td>
+        <td>80</td>
+        <td>1942-07-12</td>
+    </tr>
+</table>
+
+<br><br>
+
+<!-- THIRD TABLE -->
+<table class="third">
+    <colgroup>
+        <col span = "3">
+        <col span="2" style="background-color: #D6EEEE;">
+    </colgroup>
+    <tr>
+        <th>Firstname</th>
+        <th>Lastname</th>
+        <th>Savings</th>
+        <th> address</th>
+        <th>city</th>
+    </tr>
+
+    <tr>
+        <td>Peter</td>
+        <td>Griffin</td>
+        <td>$100</td>
+        <td>123 Main St</td>
+        <td>Quahog</td>
+    </tr>
+
+    <tr>
+        <td>Lois</td>
+        <td>Griffin</td>
+        <td>$150</td>
+        <td>123 Main St</td>
+        <td>Quahog</td>
+    </tr>
+
+    <tr>
+        <td>Joe</td>
+        <td>Swanson</td>
+        <td>$300</td>
+        <td>456 Elm St</td>
+        <td>Quahog</td>
+    </tr>
+
+    <tr>
+        <td>Cleveland</td>
+        <td>Brown</td>
+        <td>$250</td>
+        <td>789 Oak St</td>
+        <td>Quahog</td>
+    </tr>
+</table>
+
+<ul  class = "ul1"style ="list-style-type:disc">
+    <li>Coffee</li>
+    <li>Tea</li>
+    <li>Milk</li>
+</ul>
+
+<ol class = "ol1" style="list-style-type:circle">
+    <li>Coffee</li>
+        <ol class = "innerol1"> 
+            <li>Black</li>
+            <li>With Milk</li>
+        </ol>
+    <li>Tea</li>
+    <li>Milk</li>
+</ol>
+
+<dl>
+    <dt>Coffee</dt>
+    <dd>- black hot drink</dd>
+    <dt>Milk</dt>
+    <dd>- white cold drink</dd>
+</dl>
+
+<ul class = "navigationbar">
+  <li><a href="#home">Home</a></li>
+  <li><a href="#news">News</a></li>
+  <li><a href="#contact">Contact</a></li>
+  <li><a href="#about">About</a></li>
+</ul>
+
+<ol type="I">
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li>
+</ol>
+
+<ol start="30">
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li>
+</ol>
 
 
 
