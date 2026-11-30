@@ -2,6 +2,11 @@
 
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="description" content = "Free Web tutorials">
+    <meta author="author" content="Josh Banot">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="stylesheet" href="./style.css">
     <title>MY WEBSITE</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.jpg">
@@ -353,6 +358,179 @@ The image will float to the left of the text.</p>
     <li>Item 3</li>
 </ol>
 
+<p style = "border: none"> hi</p>
+<div> hello world</div>
+<p> This is an inline span <span style="border: 1px solid black">Hello World</span></p>
+
+<div class="container">
+  <div style="background-color:#FFF4A3;">
+    <h2>London</h2>
+    <p>London is the capital city of England.</p>
+  </div>
+  <div style="background-color:#FFC0C7;">
+    <h2>Oslo</h2>
+    <p>Oslo is the capital city of Norway.</p>
+  </div>
+  <div style="background-color:#D9EEE1;">
+    <h2>Rome</h2>
+    <p>Rome is the capital city of Italy.</p>
+  </div>
+</div>
+<br><br>
+
+<h1>CSS Grid Layout</h1>
+
+<div class="containers">
+  <div class="header"><h2>My Header</h2></div>
+  <div class="menu"><a href="#">Link 1</a><br><a href="#">Link 2</a><br><a href="#">Link 3</a></div>
+  <div class="content"><h3>Lorem Ipsum</h3><p>Lorem ipsum odor amet, consectetuer adipiscing elit. Ridiculus sit nisl laoreet facilisis aliquet. Potenti dignissim litora eget montes rhoncus sapien neque urna. Cursus libero sapien integer magnis ligula lobortis quam ut.</p></div>
+  <div class="footer"><h4>Footer</h4></div>
+</div>
+
+<h2 class="city main">London</h2>
+<h2 class="city">Paris</h2>
+<h2 class="city">Tokyo</h2>
+
+<button class="testbtn">Click Me</button>
+
+<button class="testbtn" type="button">Normal Button</button>
+<button class="testbtn" type="submit">Submit</button>
+<button class="testbtn" type="reset">Reset</button>
+
+<br><br>
+<form action="/action_page.php">
+  First name: <input type="text" name="fname">
+  <button class="testbtn" type="submit">Submit</button>
+  <button class="testbtn" type="reset">Reset Form</button>
+</form>
+
+<iframe width="432" height="132" src="https://www.youtube.com/embed/62SSHK3sk9A?list=RD62SSHK3sk9A"  style="border: none;"></iframe>
+
+<iframe
+    src="https://example.com"
+    name="iframe_a"
+    width="432"
+    height="300">
+</iframe>
+
+<p>
+    <a href="https://example.com" target="iframe_a">
+        Visit Example.com
+    </a>
+</p>
+
+<p id="dates"></p>
+
+<button type="button"
+    onclick="document.getElementById('dates').innerHTML = Date()">
+    Date and Time
+</button>
+
+<br><br>
+
+<p id="demo">JavaScript can change the style of an HTML element.</p>
+
+<script>
+function biggersize() {
+  document.getElementById("demo").style.fontSize = "25px";
+  document.getElementById("demo").style.color = "red";
+  document.getElementById("demo").style.backgroundColor = "yellow";
+}
+</script>
+
+<button type="button" onclick="biggersize()">Click Me!</button>
+<br><br>
+
+<script>
+function light(sw) {
+  var pic;
+  if (sw == 0) {
+    pic = "images/lightoff.jpg"
+  } else {
+    pic = "images/lighton.jpg"
+  }
+  document.getElementById('myImage').src = pic;
+}
+</script>
+
+<img id="myImage" src="images/lightoff.jpg" width="100" height="180">
+
+<p>
+<button type="button" onclick="light(1)">Light On</button>
+<button type="button" onclick="light(0)">Light Off</button>
+</p>
+
+<br><br>
+
+<div class="cities">
+    <h1>Cities</h1>
+    <section>
+        <nav>
+            <ul>
+                <li><a href="#">London</a></li>
+                <li><a href="#">Paris</a></li>
+                <li><a href="#">Tokyo</a></li>
+            </ul>
+        </nav>
+    
+    <article>
+        <h2>London</h2>
+        <p>London is the capital city of England. It is the most populous city in the  United Kingdom.</p>
+        <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back to its founding by the Romans, who named it Londinium.</p>
+    </article>
+    </section>
+
+    <footer><p>© 2026 W3Schools</p></footer>
+</div>
+
+<br><br>
+
+<div class="flexbox">   
+    <h1>Cities</h1>
+    <section>
+        <nav>
+            <ul>
+                <li><a href="#">London</a></li>
+                <li><a href="#">Paris</a></li>
+                <li><a href="#">Tokyo</a></li>
+            </ul>
+        </nav>
+        
+    <article>
+        <h2>London</h2>
+        <p>London is the capital city of England. It is the most populous city in the  United Kingdom.</p>
+        <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back to its founding by the Romans, who named it Londinium.</p>
+    </article>
+    </section>
+
+    <footer><p>© 2026 W3Schools</p></footer>
+    </div>
+
+<br><br>
+
+
+<div class="container">
+
+    <header><h1>Cities</h1></header>
+    <section>
+        <nav>
+            <ul>
+                <li><a href="#">London</a></li>
+                <li><a href="#">Paris</a></li>
+                <li><a href="#">Tokyo</a></li>
+            </ul>
+        </nav>
+        
+    <article>
+        <h2>London</h2>
+        <p>London is the capital city of England. It is the most populous city in the  United Kingdom.</p>
+        <p>Standing on the River Thames, London has been a major settlement for two millennia, its history going back to its founding by the Romans, who named it Londinium.</p>
+    </article>
+    </section>
+
+    <footer><p>© 2026 W3Schools</p></footer>
+    </div>
+</div>
 
 
 </body>
