@@ -222,17 +222,24 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-/* header */
-.cities h1 {
+
+/*--------------FLOAT----------------*/
+* {box-sizing: border-box;}
+body {font-family: Arial, Helvetica, sans-serif;}
+
+.float header {
   background-color: #666;
   padding: 20px;
   text-align: center;
-  font-size: 35px;
   color: white;
 }
 
-/* Create two columns/boxes that floats next to each other */
-.cities nav {
+.float header h1{
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.float nav {
   float: left;
   width: 25%;
   height: 300px; /* only for demonstration, should be removed */
@@ -241,12 +248,12 @@ body {
 }
 
 /* Style the list inside the menu */
-.cities nav ul {
+.float nav ul {
   list-style-type: none;
   padding: 0;
 }
 
-.cities article {
+.float article {
   float: left;
   padding: 15px;
   width: 75%;
@@ -254,19 +261,19 @@ body {
   height: 300px; /* only for demonstration, should be removed */
 }
 
-.cities article h2 {
+.float article h2 {
   font-size: 2rem;
 }
 
 /* Clear floats after the columns */
-.cities section::after {
+.float section::after {
   content: "";
   display: table;
   clear: both;
 }
 
 /* Style the footer */
-.cities footer {
+.float footer {
   background-color: #777;
   padding: 10px;
   text-align: center;
@@ -275,134 +282,200 @@ body {
 
 /* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
 @media (max-width: 600px) {
-  nav, article {
+  .float nav, .float article {
     width: 100%;
     height: auto;
   }
 }
 
 
-<!--------------->
+/*--------------FLEXBOX----------------*/
 
-.flexbox > h1 {
+.flexbox header {
     background-color: #666;
     padding: 20px;
     text-align: center;
     color: white;
+}
+
+.flexbox header h1 {
+    font-size: 2.5rem;
     margin: 0;
 }
 
-/* Container for flexboxes */
+/* Container */
 .flexbox section {
-  display: flex;
+    display: flex;
 }
 
-/* navigation menu */
+/* Navigation menu */
 .flexbox nav {
-  flex: 1;
-  background-color: #ccc;
-  padding: 15px;
-}
-
-/* Style list inside nav menu */
-.flexbox nav ul {
-  list-style-type: none;
-  padding: 0;
-}
-
-/* Style the content */
-.flexbox article {
-  flex: 4;
-  background-color: #f1f1f1;
-  padding: 15px;
-}
-
-.flexbox article h2 {
-  font-size: 2rem;
-}
-
-/* Style the footer */
-.flexbox footer {
-  background-color: #888;
-  padding: 10px;
-  text-align: center;
-  color: white;
-}
-
-/* Responsive layout - makes the menu and the content sit on top of each other instead of next to each other */
-@media (max-width: 600px) {
-  .flexbox section {
-    flex-direction: column;
-  }
-}
-
-<!---------->
-.container {
-    display: grid;
-    grid-template-areas:
-        "header"
-        "section"
-        "footer";
-}
-
-/* Header */
-.container header {
-    grid-area: header;
-    background-color: #666;
-    padding: 20px;
-    text-align: center;
-    color: white;
-}
-
-.container header h1 {
-    font-size: 2.5rem;
-}
-
-/* Section layout */
-.container section {
-    display: grid;
-    grid-template-areas: "menu content";
-    grid-template-columns: 1fr 3fr;
-}
-
-/* Navigation */
-.container nav {
-    grid-area: menu;
+    flex: 1;
     background-color: #ccc;
     padding: 15px;
 }
 
-.container nav ul {
+/* Navigation links */
+.flexbox nav ul {
     list-style-type: none;
     padding: 0;
 }
 
-/* Content */
-.container article {
-    grid-area: content;
+.flexbox nav a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+}
+
+/* Article */
+.flexbox article {
+    flex: 4;
     background-color: #f1f1f1;
     padding: 15px;
 }
 
-.container article h2 {
+.flexbox article h2 {
     font-size: 2rem;
 }
 
 /* Footer */
-.container footer {
-    grid-area: footer;
+.flexbox footer {
     background-color: #888;
     padding: 10px;
     text-align: center;
     color: white;
+    margin-bottom: 40px;
 }
 
 /* Responsive layout */
 @media (max-width: 600px) {
-    .container section {
-        grid-template-areas:
-            "menu"
-            "content";
-        grid-template-columns: 1fr;
+    .flexbox section {
+        flex-direction: column;
+    }
+    .flexbox nav ul {
+        display: flex;
+        justify-content: space-around;
+        margin: 0;
+    }
+    .flexbox nav a {
+        padding: 10px;
+    }
+}
+
+/*--------------GRID-------------*/
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+}
+
+/* header */
+.container header {
+  grid-area: header;
+  background-color: #666;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.container header h1 {
+  font-size: 2.5rem;
+}
+
+.container nav {
+  grid-area: menu;
+  background-color: #ccc;
+  padding: 15px;
+}
+
+.container nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.container article {
+  grid-area: content;
+  background-color: #f1f1f1;
+  padding: 15px;
+}
+
+.container article h2 {
+  font-size: 2rem;
+}
+
+/* Style the footer */
+.container footer {
+  grid-area: footer;
+  background-color: #888;
+  padding: 10px;
+  text-align: center;
+  color: white;
+  
+}
+
+@media (max-width: 600px) {
+  .container {
+  grid-template-areas:
+    "header header"
+    "menu menu"
+    "content content"    
+    "footer footer";
+    }
+}
+
+/*--------RESPONSIVE WEB DESIGN -----------*/
+* {
+    box-sizing: border-box;
+}
+
+.menu {
+    float: left;
+    width: 20%;
+}
+
+.menuitem {
+    padding: 8px;
+    margin-top: 7px;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.main {
+    float: left;
+    width: 60%;
+    padding: 0 20px;
+    overflow: hidden;
+}
+
+.right {
+    background-color: lightblue;
+    float: left;
+    width: 20%;
+    padding: 10px 15px;
+    margin-top: 7px;
+}
+
+@media only screen and (max-width: 800px) {
+    /* For tablets */
+    .main {
+        width: 80%;
+        padding: 0;
+    }
+
+    .right {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    /* For mobile phones */
+    .menu, .main, .right {
+        width: 100%;
+    }
+    .menuitem{
+      flex:1;
+      text-align: center;
     }
 }
