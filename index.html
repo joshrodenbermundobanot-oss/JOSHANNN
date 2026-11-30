@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link rel="stylesheet" href="./style.css">
-    <link rel="javascript" href="./javascript.js">
+    <script src="./javascript.js" defer></script>
     <title>MY WEBSITE</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.jpg">
 </head>
@@ -92,10 +92,7 @@
         There<br>   
     </address>
 
-   <!-- This is a comment -->
-   <!-- comment to 
-     fhwfowhefoewfwf
-     -->
+   
 
     <h1 style="background-color: blue;">Travel Guide</h1>
     <p style="background-color: rgb(85, 128, 85, 0.5); border: 2px solid rgb(95, 47, 95)">Welcome to our travel guide! Explore the world with us.</p>
@@ -163,12 +160,6 @@ The image will float to the left of the text.</p>
         href="https://www.google.com/search?q=coffee"
         onclick="myFunction()">
 </map>
-
-<script>
-    function myFunction() { alert("Youu clicked the coffee cup!");}
-    function myFunctionCof() {alert("Youu clicked the computer!");}
-    function myFunctionPhone() {alert("Youu clicked the phone!");}
-</script>
 
 <br><br>
 <p class="custom-style"> This is a paragraph with a custom style.</p>
@@ -537,16 +528,16 @@ function light(sw) {
 
 <div style="overflow:auto">
   <div class="menu">
-    <div class="menuitem">The Walk</div>
-    <div class="menuitem">Transport</div>
-    <div class="menuitem">History</div>
-    <div class="menuitem">Gallery</div>
+    <div class="menuitem" onclick="showPlace('walk',this)">The Walk</div>
+    <div class="menuitem" onclick="showPlace('transport',this)">Transport</div>
+    <div class="menuitem" onclick="showPlace('history',this)">History</div>
+    <div class="menuitem" onclick="showPlace('gallery',this)">Gallery</div>
   </div>
 
-  <div class="main">
-    <h2>The Walk</h2>
-    <p>The walk from Monterosso to Riomaggiore will take you approximately two hours, give or take an hour depending on the weather conditions and your physical shape.</p>
-    <img src="images/favicon.jpg" style="width:40%">
+  <div class="main" id="mainContent">
+    <h2 id="title">The Walk</h2>
+    <p id="description">The walk from Monterosso to Riomaggiore will take you approximately two hours, give or take an hour depending on the weather conditions and your physical shape.</p>
+    <img id="placeImage"src="images/favicon.jpg" style="width:40%">
   </div>
 
   <div class="right">
@@ -570,7 +561,27 @@ function light(sw) {
     to see the content respond to the resizing.
 </div>
 
+<!--Reponsive Text-->
+<h1 style="font-size:10vw;">Responsive Text</h1>
 
+<p style="font-size:5vw;">Resize the browser window to see how the text size scales.</p>
+
+<button id="openBtn">Open dialog</button>
+
+<dialog id="myDialog">
+  <p>Hello! I am a dialog.</p>
+  <button id="closeBtn">Close</button>
+</dialog>
+
+<h2>HTML Forms</h2>
+
+<form action="/action_page.php">
+  <label for="fname">First name:</label><br>
+  <input type="text" id="fname" name="fname" value=""><br>
+  <label for="lname">Last name:</label><br>
+  <input type="text" id="lname" name="lname" value=""><br><br>
+  <input type="submit" value="Submit">
+</form> 
 
 
 </body>

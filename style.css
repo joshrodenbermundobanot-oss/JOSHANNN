@@ -442,6 +442,13 @@ body {font-family: Arial, Helvetica, sans-serif;}
     border-bottom: 1px solid #f1f1f1;
 }
 
+.menuitem.active {
+  background-color: #333;
+  color: white;
+  border-radius: 15px;
+  text-align: center;
+
+}
 .main {
     float: left;
     width: 60%;
